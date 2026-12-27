@@ -25,6 +25,7 @@ I value clear problem definitions, honest evaluation, reproducible experiments a
 
 | Project | What to explore | Technologies |
 | --- | --- | --- |
+| [Data Quality Analyst Agent](https://github.com/AK-1809-TRIGGER/Data-quality-agent) | Read-only data audit tools, bounded agent orchestration, evidence trace and human review | Python · FastAPI · function calling (optional) |
 | [Document Q&A](https://github.com/AK-1809-TRIGGER/doc-qa) | Document retrieval and grounded answers with source context | Python · scikit-learn · Groq |
 | [Retail Demand Forecasting](https://github.com/AK-1809-TRIGGER/walmart-demand-forecasting) | Exploratory analysis, time-series model comparison and demand-volatility indicators | Python · Pandas · ARIMA · Prophet |
 | [Trust-Aware Memory](https://github.com/AK-1809-TRIGGER/GenAi-Hackathon) | Claim verification, contradiction handling and explainable memory updates | Python · Streamlit · rule-based agents |
