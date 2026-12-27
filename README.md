@@ -32,6 +32,24 @@ I value clear problem definitions, honest evaluation, reproducible experiments a
 | [Titanic ML Pipeline](https://github.com/AK-1809-TRIGGER/Titanic-Survival-Prediction-Model) | Classification, feature engineering and model inference | scikit-learn · FastAPI · Docker · Streamlit |
 | [Zara Customer Insights](https://github.com/AK-1809-TRIGGER/Zara-Customer-Insights-Dashboard-Power-BI-) | Customer spending, loyalty and segmentation analysis | Power BI · Power Query · Excel |
 
+## Engineering & deployment preparation
+
+[![Data Quality CI](https://github.com/AK-1809-TRIGGER/Data-quality-agent/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/AK-1809-TRIGGER/Data-quality-agent/actions)
+[![DocQA CI](https://github.com/AK-1809-TRIGGER/doc-qa/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/AK-1809-TRIGGER/doc-qa/actions)
+[![Forecasting CI](https://github.com/AK-1809-TRIGGER/walmart-demand-forecasting/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/AK-1809-TRIGGER/walmart-demand-forecasting/actions)
+[![Titanic CI](https://github.com/AK-1809-TRIGGER/Titanic-Survival-Prediction-Model/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/AK-1809-TRIGGER/Titanic-Survival-Prediction-Model/actions)
+
+Container definitions, local health checks, regression tests, and deployment runbooks are available for selected applications:
+- [DocQA: AWS ECS / Cloud Run](https://github.com/AK-1809-TRIGGER/doc-qa/blob/main/docs/CLOUD_DEPLOYMENT.md)
+- [Forecasting: AWS Fargate batch / Cloud Run Jobs](https://github.com/AK-1809-TRIGGER/walmart-demand-forecasting/blob/main/docs/CLOUD_DEPLOYMENT.md)
+- [Titanic: container deployment guide](https://github.com/AK-1809-TRIGGER/Titanic-Survival-Prediction-Model/blob/main/deploy/README.md)
+- [Trust-Aware Memory: Streamlit deployment guide](https://github.com/AK-1809-TRIGGER/GenAi-Hackathon/blob/main/deploy/README.md)
+- [Data Quality Agent: deployment checklist](https://github.com/AK-1809-TRIGGER/Data-quality-agent/blob/main/DEPLOYMENT.md)
+
+These are deployment-preparation artifacts; live cloud deployment and commercial production operation have not been verified.
+
+**Earlier work:** [AI Academy (Django/React)](https://github.com/AK-1809-TRIGGER/ai-academy) · [Sales dashboard](https://github.com/AK-1809-TRIGGER/PowerBI-Sales-Dashboard)
+
 ## Technical toolkit
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
