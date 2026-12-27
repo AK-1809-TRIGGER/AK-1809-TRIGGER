@@ -1,0 +1,66 @@
+<div align="center">
+
+<img src="./assets/portfolio-banner.svg" alt="Abhishek Khemani | AI/ML · Data Science · Python" width="100%"/>
+
+# Abhishek Khemani
+
+**BCA 2026 Graduate · Data Science & Applied AI · Jaipur, India**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekkhemani/)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AK-1809-TRIGGER?tab=repositories)
+
+**Open to entry-level AI/ML, Data Science and GenAI opportunities**
+
+</div>
+
+---
+
+## About me
+
+I am a Computer Applications graduate interested in turning raw data into dependable models and useful AI applications. My data analyst internship gave me practical exposure to Python, SQL, data quality, reporting and Power BI. My portfolio explores classical machine learning, retail forecasting, document question answering and explainable decision pipelines.
+
+I value clear problem definitions, honest evaluation, reproducible experiments and readable implementations.
+
+## Featured work
+
+| Project | What to explore | Technologies |
+| --- | --- | --- |
+| [Document Q&A](https://github.com/AK-1809-TRIGGER/doc-qa) | Document retrieval and grounded answers with source context | Python · scikit-learn · Groq |
+| [Retail Demand Forecasting](https://github.com/AK-1809-TRIGGER/walmart-demand-forecasting) | Exploratory analysis, time-series model comparison and demand-volatility indicators | Python · Pandas · ARIMA · Prophet |
+| [Trust-Aware Memory](https://github.com/AK-1809-TRIGGER/GenAi-Hackathon) | Claim verification, contradiction handling and explainable memory updates | Python · Streamlit · rule-based agents |
+| [Titanic ML Pipeline](https://github.com/AK-1809-TRIGGER/Titanic-Survival-Prediction-Model) | Classification, feature engineering and model inference | scikit-learn · FastAPI · Docker · Streamlit |
+| [Zara Customer Insights](https://github.com/AK-1809-TRIGGER/Zara-Customer-Insights-Dashboard-Power-BI-) | Customer spending, loyalty and segmentation analysis | Power BI · Power Query · Excel |
+
+## Technical toolkit
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square&logo=databricks&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Docker (basics)](https://img.shields.io/badge/Docker-basics-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Areas of focus:** data preprocessing, EDA, feature engineering, model evaluation, time-series forecasting, retrieval-augmented generation, API-based model serving and analytical reporting.
+
+## Experience
+
+- **Data Analyst Intern — Zucol Services:** Python and SQL data analysis, data validation and Power BI reporting.
+- **Django Developer Intern — TEN:** backend development and API integration.
+
+## Currently improving
+
+- Reproducible model evaluation and tested application workflows
+- Document retrieval quality and grounded LLM answers
+- Production-oriented engineering fundamentals
+
+This portfolio contains learning projects, experiments and hackathon work; repository documentation describes the actual implementation and limitations. Recent portfolio refinements may be AI-assisted.
+
+<div align="center">
+
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/abhishekkhemani/)
+
+</div>
