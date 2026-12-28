@@ -23,14 +23,14 @@ I value clear problem definitions, honest evaluation, reproducible experiments a
 
 ## Featured work
 
-| Project | What to explore | Technologies |
-| --- | --- | --- |
-| [Data Quality Analyst Agent](https://github.com/AK-1809-TRIGGER/Data-quality-agent) | Read-only data audit tools, bounded agent orchestration, evidence trace and human review | Python · FastAPI · function calling (optional) |
-| [Document Q&A](https://github.com/AK-1809-TRIGGER/doc-qa) | Document retrieval and grounded answers with source context | Python · scikit-learn · Groq |
-| [Retail Demand Forecasting](https://github.com/AK-1809-TRIGGER/walmart-demand-forecasting) | Exploratory analysis, time-series model comparison and demand-volatility indicators | Python · Pandas · ARIMA · Prophet |
-| [Trust-Aware Memory](https://github.com/AK-1809-TRIGGER/GenAi-Hackathon) | Claim verification, contradiction handling and explainable memory updates | Python · Streamlit · rule-based agents |
-| [Titanic ML Pipeline](https://github.com/AK-1809-TRIGGER/Titanic-Survival-Prediction-Model) | Classification, feature engineering and model inference | scikit-learn · FastAPI · Docker · Streamlit |
-| [Zara Customer Insights](https://github.com/AK-1809-TRIGGER/Zara-Customer-Insights-Dashboard-Power-BI-) | Customer spending, loyalty and segmentation analysis | Power BI · Power Query · Excel |
+| Project | What to explore | Technologies | Demo |
+| --- | --- | --- | --- |
+| [Data Quality Analyst Agent](https://github.com/AK-1809-TRIGGER/Data-quality-agent) | Read-only data audit tools, bounded agent orchestration, evidence trace and human review | Python · FastAPI · Streamlit | [Open](https://abhi-data-quality.streamlit.app/) |
+| [Document Q&A](https://github.com/AK-1809-TRIGGER/doc-qa) | Document retrieval and grounded answers with source context | Python · scikit-learn · Groq | [Open](https://abhi-document-search.streamlit.app/) |
+| [Retail Demand Forecasting](https://github.com/AK-1809-TRIGGER/walmart-demand-forecasting) | Exploratory analysis, time-series model comparison and demand-volatility indicators | Python · Pandas · ARIMA · Prophet | [Open](https://abhi-walmart-forecast.streamlit.app/) |
+| [Trust-Aware Memory](https://github.com/AK-1809-TRIGGER/GenAi-Hackathon) | Evidence scoring, contradiction handling and explainable memory updates | Python · Streamlit · rule-based agents | [Open](https://abhi-agent-memory.streamlit.app/) |
+| [Titanic ML Pipeline](https://github.com/AK-1809-TRIGGER/Titanic-Survival-Prediction-Model) | Classification, feature engineering and model inference | scikit-learn · FastAPI · Docker · Streamlit | [Open](https://titanic-survival-prediction-model-2bjpwmpxsdntkeek9bjalj.streamlit.app/) |
+| [Zara Customer Insights](https://github.com/AK-1809-TRIGGER/Zara-Customer-Insights-Dashboard-Power-BI-) | Customer spending, loyalty and segmentation analysis | Power BI · Power Query · Excel | [Open synthetic companion](https://abhi-customer-insights.streamlit.app/) |
 
 ## Engineering & deployment preparation
 
@@ -46,9 +46,9 @@ Container definitions, local health checks, regression tests, and deployment run
 - [Trust-Aware Memory: Streamlit deployment guide](https://github.com/AK-1809-TRIGGER/GenAi-Hackathon/blob/main/deploy/README.md)
 - [Data Quality Agent: deployment checklist](https://github.com/AK-1809-TRIGGER/Data-quality-agent/blob/main/DEPLOYMENT.md)
 
-These are deployment-preparation artifacts; live cloud deployment and commercial production operation have not been verified.
+The public demos above run on Streamlit Community Cloud. The AWS/GCP runbooks remain deployment preparation, not deployed cloud production systems. Free demos may sleep after inactivity; visitors can wake them from the app page.
 
-**Earlier work:** [AI Academy (Django/React)](https://github.com/AK-1809-TRIGGER/ai-academy) · [Sales dashboard](https://github.com/AK-1809-TRIGGER/PowerBI-Sales-Dashboard)
+**Earlier work:** [AI Academy (Django/React)](https://github.com/AK-1809-TRIGGER/ai-academy) · [Sales dashboard](https://github.com/AK-1809-TRIGGER/PowerBI-Sales-Dashboard) ([synthetic demo](https://abhi-sales-dashboard.streamlit.app/)) · [Appointment OOP simulation](https://github.com/AK-1809-TRIGGER/hospital-oop-system) ([demo](https://abhi-hospital-demo.streamlit.app/))
 
 ## Technical toolkit
 
