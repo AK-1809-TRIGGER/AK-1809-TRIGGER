@@ -76,7 +76,7 @@ The public demos above run on Streamlit Community Cloud. The AWS/GCP runbooks re
 - Document retrieval quality and grounded LLM answers
 - Production-oriented engineering fundamentals
 
-This portfolio contains learning projects, experiments and hackathon work; repository documentation describes the actual implementation and limitations. Recent portfolio refinements may be AI-assisted.
+Projects here include learning exercises, experiments and hackathon work. Some recent improvements use AI-assisted development. Each repository explains its implementation, benchmarks and limitations.
 
 <div align="center">
 
